@@ -279,24 +279,4 @@ You should see:
 
 ---
 
-# ✅ NEXT STEPS
-
-You can extend this guide with:
-
-- ➕ Other SFTP server setups (AWS, Azure, etc.)
-- ➕ AEP Dataset Export via API (future section)
-
----
-
-# 🏁 SUMMARY
-
-| Component | Tool |
-|----------|------|
-| SFTP Server | Rebex |
-| Tunnel | ngrok |
-| Platform | Adobe Experience Platform |
-| Format | Parquet |
-
----
-
 ✅ You now have a complete working pipeline: **AEP → SFTP → Local**
